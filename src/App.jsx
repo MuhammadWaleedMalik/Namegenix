@@ -1,16 +1,16 @@
 import { Routes, Route } from 'react-router-dom';
 
 import Layout from './components/Layout';
-import Home from './pages/Home';
-import Pricing from './pages/Pricing';
-import Blog from './pages/Blog';
-import Login from './pages/Login';
-import SignUp from './pages/SignUp';
-import NotFound from  './pages/NotFound';
-import Privacy from   './pages/Privacy';
-import Terms from     './pages/Terms';
-import Aboutus from   './pages/Aboutus';
-import Name from './pages/name';
+import Home from './views/Home';
+import Pricing from './views/Pricing';
+import Blog from './views/Blog';
+import Login from './views/Login';
+import SignUp from './views/SignUp';
+import NotFound from  './views/NotFound';
+import Privacy from   './views/Privacy';
+import Terms from     './views/Terms';
+import Aboutus from   './views/Aboutus';
+import Name from './views/name';
 
 
 
@@ -21,17 +21,17 @@ import ProtectedRoute from './components/ProtectedRoute';
 
 
 
-import Docs from './pages/Docs';
+import Docs from './views/Docs';
 
 
 
 
-import DashboardC from './pages/DashboardC';
+import DashboardC from './views/DashboardC';
 
 
-import PricingBasic from './pages/PricingBasic';
-import PricingEnterprice from './pages/PricingEnterprice';
-import PricingPro from './pages/PricingPro';
+import PricingBasic from './views/PricingBasic';
+import PricingEnterprice from './views/PricingEnterprice';
+import PricingPro from './views/PricingPro';
 
 
 

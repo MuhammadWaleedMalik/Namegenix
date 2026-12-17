@@ -65,3 +65,4 @@ export interface GalleryItem {
   createdAt: string;
   tags: string[];
 }
+export type ThemeType = "theme-blue";

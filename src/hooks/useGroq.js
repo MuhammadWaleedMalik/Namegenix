@@ -4,7 +4,7 @@ import useRemoveCredits from "./useRemoveCredit";
 
 
 const groq = new Groq({
-  apiKey: import.meta.env.VITE_GROQ_KEY || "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",
+  apiKey: process.env.SITE_GROQ_KEY || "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",
   dangerouslyAllowBrowser: true,
 });
 

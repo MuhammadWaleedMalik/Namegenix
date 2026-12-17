@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const API_URL = import.meta.env.VITE_REACT_APP_API_URL; // Read from environment variable
+const API_URL = process.env.NEXT_PUBLIC_REACT_APP_API_URL; // Read from environment variable
 
 const useGoogle = () => {
   const [loading, setLoading] = useState(false);

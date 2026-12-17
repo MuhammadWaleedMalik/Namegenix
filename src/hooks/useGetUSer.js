@@ -1,7 +1,7 @@
 import { useState, useCallback } from "react";
 import axios from "axios";
 
-const API_URL = import.meta.env.VITE_REACT_APP_API_URL;
+const API_URL = process.env.NEXT_PUBLIC_REACT_APP_API_URL;
 
 const useGetUser = () => {
   const [user, setUser] = useState(null);
